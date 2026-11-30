@@ -8,3 +8,5 @@
 - Before proposing next steps, check the current state (`ls`, `git status`, file contents). I often change things without reporting back.
 - Ask before decisions that are mine to make (naming, architecture, tools). Give a recommendation with the reason.
 - Never commit or push without my approval (see [git.md](git.md)).
+- When I ask for a questionnaire (anket), give it as interactive multiple-choice questions, not a text list. Allow multiple selections where the options are not mutually exclusive.
+- When I ask for an explanation, give the explanation in a plain message and stop. Do not ask for my decision again until I have seen it.
