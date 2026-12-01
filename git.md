@@ -15,7 +15,7 @@ If I say "commit and push" (in any form), step 1 still applies: propose the mess
 ## Rules
 
 - Every repo is a git repo from the start (`git init` before `openspec init`).
-- Each repo has its own GitHub repository. In multi-repo projects, every repo name starts with `<project>-` (for example `xbank-specs`, `xbank-ms-account`).
+- Each repo has its own GitHub repository. In multi-repo projects, every repo name starts with `<project>-` (for example `<project>-specs`, `<project>-ms-<name>`).
 - Commit after each logical step. Do not mix unrelated changes in one commit.
 - A commit message is one Conventional Commits subject line. No body, except attribution trailers.
 - Use Conventional Commits:

@@ -32,6 +32,7 @@ Decide these with me for each project and record the decision in the project's `
 ## Docker
 
 - Every compose file sets `name: <project>`, so all compose files of a project form one Compose project.
+- A service repo has one compose file per environment: `docker-compose.yml` runs prod (compose service `ms-<name>`), `docker-compose.dev.yml` runs dev (compose service `ms-<name>-dev`).
 - Compose files set no `container_name`. Compose names containers `<project>-<service>-<n>`, so a service can run several replicas.
 - Every container joins the shared external network `<project>_network`.
 - Before running Docker commands, the assistant checks that `<project>_network` exists and creates it when it is missing. The repo's `README.md` states that the network is required on every machine that runs the containers and gives `docker network create <project>_network`.

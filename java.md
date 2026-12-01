@@ -9,8 +9,12 @@ Decide these with me for each project and record the decision in the project's `
 - Build tool and DSL. Whatever is chosen, always use its committed wrapper (`./gradlew`, `./mvnw`), never a globally installed one.
 - Mapping library.
 - Whether to use Lombok.
-- Base package and package layout inside a service.
+- Package layout inside a service.
 - Detailed architecture: any extra layers.
+
+## Packages
+
+- Base package of a microservice is `com.<project>.ms.<service>`.
 
 ## Layers
 
