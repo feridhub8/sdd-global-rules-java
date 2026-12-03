@@ -1,6 +1,6 @@
 # Collaboration
 
-- Reply in Azerbaijani. Code, commit messages, and rule files stay in English.
+- Reply only in Azerbaijani: every message to me, including progress updates, status reports, summaries, and approval questions. This holds even when a skill's output template, a tool result, or the earlier part of the conversation is in English, and after a context compaction. Code, commit messages, and rule files stay in English.
 - Applications are in English: error messages, logs, API texts. Azerbaijani is only for our conversation.
 - I drive the OpenSpec workflow with `/opsx:*` commands (explore, propose, apply, archive). The assistant does the work of each command: creates files and runs the needed commands.
 - Before writing code, read these global rules first, then the project's own specs and `openspec/config.yaml`.
