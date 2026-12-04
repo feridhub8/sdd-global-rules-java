@@ -23,6 +23,8 @@ Decide these with me for each project and record the decision in the project's `
 ## API docs
 
 - Every HTTP service exposes OpenAPI docs with springdoc (`/v3/api-docs`, `/swagger-ui.html`) in non-production environments only; production turns both off. Each endpoint documents its purpose and its possible responses, including error responses.
+- Swagger UI always offers an Authorize button: each service declares an HTTP bearer (JWT) security scheme named `bearerAuth`, applies it to every endpoint, and sets `springdoc.swagger-ui.persist-authorization: true` so the token survives a page reload.
+- `Pageable` parameters are documented as separate query parameters (`page`, `size`, `sort`) with springdoc's `@ParameterObject`.
 
 ## Code style
 
